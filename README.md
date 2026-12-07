@@ -57,7 +57,7 @@ Then, add the input to the system packages in any Nix module's configuration lik
 
 {
   environment.systemPackages = with pkgs; [
-    inputs.drive-wiper.packages.${pkgs.stdenv.hostPlatform.system}
+    inputs.drive-wiper.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 }
 ```
